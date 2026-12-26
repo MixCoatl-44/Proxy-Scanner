@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-26T04:07:49.482963",
-  "total_proxies": 190722,
+  "collected_at": "2026-12-26T12:15:24.717590",
+  "total_proxies": 113497,
   "sources": [
     {
       "name": "ProxyScrape",
       "url": "https://api.proxyscrape.com/v2/?request=getproxies&protocol=socks5&timeout=10000&country=all",
       "success": true,
-      "count": 423,
+      "count": 409,
       "error": null
     },
     {
@@ -20,21 +20,21 @@
       "name": "OpenProxyList",
       "url": "https://openproxylist.xyz/socks5.txt",
       "success": true,
-      "count": 9985,
+      "count": 9547,
       "error": null
     },
     {
       "name": "ProxyScrape v3",
       "url": "https://api.proxyscrape.com/v3/free-proxy-list/get?request=displayproxies&protocol=socks5&timeout=10000",
       "success": true,
-      "count": 419,
+      "count": 417,
       "error": null
     },
     {
       "name": "TheSpeedX",
       "url": "https://raw.githubusercontent.com/TheSpeedX/SOCKS-List/master/socks5.txt",
       "success": true,
-      "count": 1721,
+      "count": 1338,
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "name": "monosans",
       "url": "https://raw.githubusercontent.com/monosans/proxy-list/main/proxies/socks5.txt",
       "success": true,
-      "count": 266,
+      "count": 278,
       "error": null
     },
     {
@@ -69,7 +69,7 @@
       "name": "roosterkid",
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/SOCKS5_RAW.txt",
       "success": true,
-      "count": 6,
+      "count": 5,
       "error": null
     },
     {
@@ -82,9 +82,9 @@
     {
       "name": "prxchk",
       "url": "https://raw.githubusercontent.com/prxchk/proxy-list/main/socks5.txt",
-      "success": true,
-      "count": 10,
-      "error": null
+      "success": false,
+      "count": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "STARTER8128",
@@ -96,16 +96,16 @@
     {
       "name": "zloi-user",
       "url": "https://raw.githubusercontent.com/zloi-user/hideip.me/main/socks5.txt",
-      "success": true,
-      "count": 357,
-      "error": null
+      "success": false,
+      "count": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "Anonym0usWork1221",
       "url": "https://raw.githubusercontent.com/Anonym0usWork1221/Free-Proxies/main/proxy_files/socks5_proxies.txt",
-      "success": true,
-      "count": 7731,
-      "error": null
+      "success": false,
+      "count": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "ErcinDedeworker",
@@ -160,7 +160,7 @@
       "name": "Vann-Dev",
       "url": "https://raw.githubusercontent.com/Vann-Dev/proxy-list/main/proxies/socks5.txt",
       "success": true,
-      "count": 9546,
+      "count": 9115,
       "error": null
     },
     {
@@ -182,7 +182,7 @@
       "url": "https://raw.githubusercontent.com/fahimscirex/proxybd/master/proxylist/socks5.txt",
       "success": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 503"
     },
     {
       "name": "mmpx12",
@@ -194,16 +194,16 @@
     {
       "name": "zevtyardt",
       "url": "https://raw.githubusercontent.com/zevtyardt/proxy-list/main/socks5.txt",
-      "success": true,
-      "count": 190708,
-      "error": null
+      "success": false,
+      "count": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "im-razvan",
       "url": "https://raw.githubusercontent.com/im-razvan/proxy_list/main/socks5.txt",
-      "success": true,
-      "count": 443,
-      "error": null
+      "success": false,
+      "count": 0,
+      "error": "HTTP 503"
     },
     {
       "name": "GeoNode",
